@@ -193,7 +193,7 @@ local function CatnipEaten(inst, eater)
 
         eater.components.talker:Say("Oh- this ain't good.")
         eater.components.health:DeltaPenalty(-0.5)
-        eater:AddTag("groggy")
+        eater.components.grogginess:AddGrogginess(2, 10)
 
     else
         eater.components.talker:Say("Blegh")
@@ -268,7 +268,7 @@ local function OnTick(inst, target)
     if target.components.health ~= nil and
         not target.components.health:IsDead() and
         not target:HasTag("playerghost") then
-        target.components.health:DoDelta(2, nil, "catnip")
+        target.components.health:DoDelta(5, nil, "catnip")
 
         if target and target.player_classified and TUNING.WELINA_CATNIP_MUSIC == 1 then
             target.player_classified.gethigh:push()
@@ -282,7 +282,7 @@ end
 
 local function KnockHerOut(target)
     if target.components.sanity:GetPercent() == 0 then
-        target.components.grogginess:AddGrogginess(3, 2)
+        target.components.grogginess:AddGrogginess(3, 5)
 
         target:RemoveEventCallback("sanitydelta", KnockHerOut)
 --[[         if TUNING.WELINA_CATNIP_MUSIC == 1 then
@@ -305,6 +305,7 @@ local function OnAttached(inst, target)
 
     target.components.sanity.dapperness = -1.20
     target.components.locomotor:SetExternalSpeedMultiplier(inst, "catnipboost", TUNING.WELINA_MOVESPEED * 1.1)
+	
 
 
 

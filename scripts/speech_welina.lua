@@ -3,9 +3,9 @@ return{
 	{
 		ACTIVATE =
 		{
-			CARNIVAL_HOST_HERE = "A HUGE bird... Like, how huge...?",
+			CARNIVAL_HOST_HERE = "I wish I could eat these dumb birds, but the universe does not allow it.",
 			EMPTY_CATCOONDEN = "Nyothing else? Lame.",
-			HOSTBUSY = "Oh... I guess I'm not important enough...",
+			HOSTBUSY = "Am I just that unimportant.",
 			KITCOON_HIDEANDSEEK_NOT_ENOUGH_HIDERS = "We'd need more meows for this.",
 			KITCOON_HIDEANDSEEK_NOT_ENOUGH_HIDING_SPOTS = "This place's kind of unfair for this.",
 			KITCOON_HIDEANDSEEK_ONE_GAME_PER_DAY = "Can't give meow even a meowment of happiness...",
@@ -85,13 +85,13 @@ return{
 		},
 		COOK =
 		{
-			GENERIC = "Is it going to blow up in my face.",
-			INUSE = "As long as y-you make something edible...",
+			GENERIC = "Is it going to blow up in my face or what.",
+			INUSE = "Do you mind, I'm trying to eat here.",
 			TOOFAR = "I'll have to get closer.",
 		},
 		DISMANTLE =
 		{
-			COOKING = "W-what are you cooking, TELL MEOW.",
+			COOKING = "How about you share some with the rest of us.",
 			INUSE = "Do you even know how to use this.",
 			NOTEMPTY = "I'll have to, like, get rid of the stuff in it first.",
 		},
@@ -401,14 +401,14 @@ return{
 		NO_STATION = "I can't just make this in the middle of nyowhere.",
 		NO_TECH = "I'm too stupid to myake this",
 	},
-	ANNOUNCE_CANT_ESCAPE_CURSE = "This curse is such a pain!",
+	ANNOUNCE_CANT_ESCAPE_CURSE = "What a pain...",
 	ANNOUNCE_CANTBUILDHERE_YOTB_POST = "I'd rather be away from all the fuss.",
 	ANNOUNCE_CARRAT_ERROR_FELL_ASLEEP = "GET UP AND KILL THEM ALL.",
 	ANNOUNCE_CARRAT_ERROR_STUNNED = "What is it, cat got your tongue?",
 	ANNOUNCE_CARRAT_ERROR_WALKING = "Go go go goooo.",
 	ANNOUNCE_CARRAT_ERROR_WRONG_WAY =
 	{
-		"That's the wrong way blockhead!",
+		"That's the wrong way blockhead...",
 		"Go the other way dyamn it.",
 	},
 	ANNOUNCE_CARRAT_START_RACE = "GOOO NYAA-!",
@@ -428,7 +428,7 @@ return{
 		"only_used_by_wolfgang",
 		"only_used_by_wolfgang",
 	},
-	ANNOUNCE_COLD = "T-This cc-cold is... killing m-me-meow...",
+	ANNOUNCE_COLD = "L-Like the c-coldest winter c-chill...",
 	ANNOUNCE_COMPASS_OUT = "The compass thing broke down.",
 	ANNOUNCE_COZY_SLEEP = "I feel well rested, weird.",
 	ANNOUNCE_CRAFTING_FAIL = "Kah- I messed something up.",
@@ -472,7 +472,7 @@ return{
 	ANNOUNCE_EQUIP_SHADOWLEVEL_T2 = "he",
 	ANNOUNCE_EQUIP_SHADOWLEVEL_T3 = "ha",
 	ANNOUNCE_EQUIP_SHADOWLEVEL_T4 = "a",
-	ANNOUNCE_EYEOFTERROR_ARRIVE = "What are you staring at, the hell?!",
+	ANNOUNCE_EYEOFTERROR_ARRIVE = "The hell you starin' at!?",
 	ANNOUNCE_EYEOFTERROR_FLYAWAY = "Well I hope we never do meet again.",
 	ANNOUNCE_EYEOFTERROR_FLYBACK = "Welcome back.",
 	ANNOUNCE_FAN_OUT = "Dyamn, I broke it.",
@@ -487,7 +487,7 @@ return{
 	ANNOUNCE_FOODMEMORY = "only_used_by_warly",
 	ANNOUNCE_FREEDOM = "No rest for the wicked.",
 	ANNOUNCE_GHOST_QUEST = "only_used_by_wendy",
-	ANNOUNCE_GHOSTDRAIN = "The voices won't let up!",
+	ANNOUNCE_GHOSTDRAIN = "The voices won't let up...",
 	ANNOUNCE_HIGHRESEARCH = "Too much knowledge for meow to handle.",
 	ANNOUNCE_HOT = "This heat is driving meow insane!",
 	ANNOUNCE_HOUNDS = "Nyaouu, they want to eat meow again.",
@@ -500,12 +500,12 @@ return{
 	ANNOUNCE_HUNT_SUCCESSFUL_FORK = "Time for some fine dining.",
 	ANNOUNCE_HUNT_WRONG_FORK = "Outsmarted by something like... that...",
 	ANNOUNCE_INSUFFICIENTFERTILIZER = "Needs more poop or something.",
-	ANNOUNCE_INV_FULL = "That's way too much load!",
+	ANNOUNCE_INV_FULL = "I can only carry so much junk.",
 	ANNOUNCE_IS_FEASTING = "Oh nice, fancy food.",
 	ANNOUNCE_KITCOON_FOUND_IN_THE_WILD = "What are YOU doing here, cupcake",
 	ANNOUNCE_KITCOON_HIDANDSEEK_FOUND =
 	{
-		"Hi there.",
+		"Uh, hi.",
 		"Could you sign myeow pawtition.",
 		"Gotcha.",
 		"I'm uh... n-nya?",
@@ -529,7 +529,7 @@ return{
 	ANNOUNCE_MEGA_FLARE_SEEN = "That flare's gonna wake up the baddies.",
 	ANNOUNCE_MONKEY_CURSE_1 = "Ohh I don't feel as catty anyamore.",
 	ANNOUNCE_MONKEY_CURSE_CHANGE = "I'm a cat, not a myeownkey!",
-	ANNOUNCE_MONKEY_CURSE_CHANGEBACK = "Forget about that, cupcake.",
+	ANNOUNCE_MONKEY_CURSE_CHANGEBACK = "Tell no nyan of this.",
 	ANNOUNCE_MOONALTAR_MINE =
 	{
 		GLASS_LOW = "The voices....",
@@ -601,10 +601,10 @@ return{
 	ANNOUNCE_SPOOKED = "The hell...?",
 	ANNOUNCE_TALK_TO_PLANTS =
 	{
-		"Can you hurry up, cupcake?",
-		"Hm... how would she do it... Uh, grow big and... I'll kiss you, darling?",
+		"Can you hurry up, cupcake.",
+		"Hm... how would she... Uh, grow big and... I'll kiss you, dar-ling?",
 		"Uhh, grow... big, or something.",
-		"Hurry up, what's taking to long!",
+		"Hurry up, what's taking so dyamn long.",
 		"I wish I could live like you... buried in the ground.",
 	},
 	ANNOUNCE_THORNS = "Pain.",
@@ -625,7 +625,7 @@ return{
 	ANNOUNCE_TOWNPORTALTELEPORT = "It's about time.",
 	ANNOUNCE_TRAP_WENT_OFF = "GYAh-ah~",
 	ANNOUNCE_UNIMPLEMENTED = "This one's not done yet.",
-	ANNOUNCE_WASHED_ASHORE = "Cough-blegh... The waves suck you in then you drown...",
+	ANNOUNCE_WASHED_ASHORE = "Cough-blegh... There ain't no rest for the wicked...",
 	ANNOUNCE_WEAK_RAT = "This rat's weak, I might as well eat it.",
 	ANNOUNCE_WEIGHT = "Weight: {weight}",
 	ANNOUNCE_WEIGHT_HEAVY = "Weight: {weight}\nEr... I'll eat it on the spot.",
@@ -717,7 +717,7 @@ return{
 		ANTLION =
 		{
 			GENERIC = "O-Oh, it's the big bad.",
-			UNHAPPY = "Did I piss it off? It look pissed!",
+			UNHAPPY = "Did I piss it off? It look pissed.",
 			VERYHAPPY = "It seems happy.",
 		},
 		ANTLIONHAT = "Bringing the spirit of change on the go.",
@@ -953,7 +953,7 @@ return{
 		},
 		BEEQUEENHIVEGROWN = "That's the mother of all hives.",
 		BEESWAX = "Hmph, it's smeowth, like him...",
-		BEETLETAUR = "Back to the dungeons with you!",
+		BEETLETAUR = "Back to the dungeons with you.",
 		BELL = "The bell...",
 		BERNIE_ACTIVE = "A LIVE teddy bear?",
 		BERNIE_BIG = "A HUGE live teddy bear?",
@@ -1073,8 +1073,8 @@ return{
 		BOMB_LUNARPLANT_WORMWOOD = "Big boom in town.",
 		BONESHARD = "Must've been alive at one point.",
 		BONESOUP = "Canyabalism.",
-		BONESTEW = "It's a filling meal.",
-		BOOK_BEES = "Beeslavery here.",
+		BONESTEW = "It's a filling myeal.",
+		BOOK_BEES = "Bee slavery here.",
 		BOOK_BIRDS = "Birds summeowning? That's infinite food.",
 		BOOK_BRIMSTONE = "I feel like toying with this could be bad.",
 		BOOK_ELEMENTAL = "The words within evoke an unknown force.",
@@ -1093,7 +1093,7 @@ return{
 		BOOK_SLEEP = "Woah, that's one boring book.",
 		BOOK_TEMPERATURE = "Helps stay cool, too bad I'm already always cool.",
 		BOOK_TENTACLES = "Now that's creepy.",
-		BOOK_WEB = "It doesn't make anyathing explode or combust, lame!",
+		BOOK_WEB = "It doesn't make anyathing explode or combust, lame.",
 		BOOKSTATION =
 		{
 			BURNT = "Womp womp.",
@@ -1101,7 +1101,7 @@ return{
 		},
 		BOOMERANG = "My actions always end up harming meow.",
 		BROKEN_FORGEDITEM = "You can still be fixed, unlike meow.",
-		BRUSH = "No one ever brushed meow, I hate this world.",
+		BRUSH = "No one ever brushed meow, I hate this world and everynyan in it.",
 		BUGNET = "Sometimes you need them alive.",
 		BULLKELP_PLANT =
 		{
@@ -1109,7 +1109,7 @@ return{
 			PICKED = "There's nyothing to take off it.",
 		},
 		BULLKELP_ROOT = "A bit weird to use.",
-		BUNDLE = "What's trapped in there is a meowstery.",
+		BUNDLE = "A bundle of meowsery.",
 		BUNDLEWRAP = "Pyacking things for a longer trip.",
 		BUNNYMAN = "Their hypocrisy will be their downfall.",
 		BUNNYSTEW = "Can't run away from meow anyamore.",
@@ -1351,11 +1351,11 @@ return{
 		CHESSPIECE_KNIGHT =
 		{
 			GENERIC = "That's a knight in shining armor.",
-			STRUGGLE = "That can't be a friendly sign.",
+			STRUGGLE = "That can't be a good sign.",
 		},
-		CHESSPIECE_MALBATROSS = "Looking at this bird myakes meow hungry.",
+		CHESSPIECE_MALBATROSS = "Looking at this stupid bird myakes meow hungry.",
 		CHESSPIECE_MANRABBIT = "Foolish creatures these are.",
-		CHESSPIECE_MINOTAUR = "Making statue of our fallen enemies is cruel, but well deserved.",
+		CHESSPIECE_MINOTAUR = "Making statues of our fallen enyamies is cruel, but well deserved.",
 		CHESSPIECE_MOON = "It's sharper than it looks.",
 		CHESSPIECE_MOOSEGOOSE =
 		{
@@ -1387,7 +1387,7 @@ return{
 		},
 		CLAYWARG =
 		{
-			GENERIC = "These dogs are really getting on my last nerve.",
+			GENERIC = "These dogs are really getting on my last nyarve.",
 			STATUE = "Guh, it looks ridiculous.",
 		},
 		COLDFIRE =
@@ -1396,7 +1396,7 @@ return{
 			GENERIC = "Stare into the light.",
 			HIGH = "It emits a monstrous roar.",
 			LOW = "It won't keep up at this rate.",
-			NORMAL = "It emits what I can only describe as a warm coldness.",
+			NORMAL = "It emits what I can only describe as a warm chill.",
 			OUT = "Yet another one falls.",
 		},
 		COLDFIREPIT =
@@ -1454,7 +1454,7 @@ return{
 		COONTAIL = "A tale that has gone cold.",
 		CORN = "What is this yellow abomyanation.",
 		CORN_COOKED = "It's almost unrecognizable now.",
-		CORN_OVERSIZED = "Some of you are afraid to be corny but I was born on the cob.",
+		CORN_OVERSIZED = "Some of you are afraid to be corny, but I was born on the cob.",
 		CORN_SEEDS = "It's for that yellow bulb vegetable, or something.",
 		COSTUME_BLACKSMITH_BODY = "If you hate yourself, just be someone else.",
 		COSTUME_DOLL_BODY = "If you hate yourself, just be someone else.",
@@ -1489,7 +1489,7 @@ return{
 		CRITTER_DRAGONLING = "Not sure how I feel about getting followed by one of these.",
 		CRITTER_EYEOFTERROR = "If I was him I would've ended myeowself at birth.",
 		CRITTER_GLOMLING = "It's an innocent fool.",
-		CRITTER_KITTEN = "It's judgements are clouded by child-like naivety.",
+		CRITTER_KITTEN = "Its judgements are clouded by child-like nyaivety.",
 		CRITTER_LAMB = "So unpleasant to touch.",
 		CRITTER_LUNARMOTHLING = "Moth into flame.",
 		CRITTER_PERDLING = "I made it clear to stay away from myeow berries.",
@@ -1510,15 +1510,15 @@ return{
 		DAYWALKER =
 		{
 			GENERIC = " You selfish scum. I'll make. You. Pay.",
-			IMPRISONED = "Those chains are making meow blush.",
-		},
+			IMPRISONED = "I've probably done worse things than whatever he's chained up for.",
+		}, 
 		DAYWALKER_PILLAR =
 		{
-			EXPOSED = "You'll crack eventually, all of us will.",
+			EXPOSED = "You'll crack eventually, all of us do.",
 			GENERIC = "There's cracks where there shouldn't be.",
 		},
 		DEAD_SEA_BONES = "As expected.",
-		DEADLYFEAST = "It smells... noxious.",
+		DEADLYFEAST = "It smells... nyoxious.",
 		DECIDUOUSTREE =
 		{
 			BURNING = "That's a shyame.",
@@ -1550,13 +1550,13 @@ return{
 		},
 		DEER_ANTLER = "The previous owner doesn't need them anyamore.",
 		DEER_GEMMED = "That gem looks a bit uncomfortable.",
-		DEERCLOPS = "It's scary, i guess.",
+		DEERCLOPS = "Yeah it's kinda scary, I guess.",
 		DEERCLOPS_EYEBALL = "A lot smaller than I thought.",
 		DEERCLOPSCORPSE =
 		{
-			BURNING = "It's already dead so like, who cares.",
-			GENERIC = "Invaders must die.",
-			REVIVING = "The wretch is being puppeteered!",
+			BURNING = "Invaders must die.",
+			GENERIC = "It's already dead so like, who cares.",
+			REVIVING = "Ohh, I guess it's nyot dead.",
 		},
 		DEERCLOPSEYEBALL_SENTRYWARD =
 		{
@@ -1600,7 +1600,7 @@ return{
 			HIGH = "It still can't warm meow heart.",
 			NORMAL = "It still can't warm meow heart.",
 		},
-		DRAGONFRUIT = "It's way more exotic than i'm used to.",
+		DRAGONFRUIT = "It's way more exotic than what I'm used to.",
 		DRAGONFRUIT_COOKED = "A little less exotic now but, it works.",
 		DRAGONFRUIT_OVERSIZED = "We sure these aren't dragon eggs or something?",
 		DRAGONFRUIT_SEEDS = "Dragon seeds, probably grows dragons.",
@@ -1640,13 +1640,13 @@ return{
 		DURIAN_OVERSIZED = "I can't endurian it anyamore.",
 		DURIAN_SEEDS = "Seeds for that trash plant.",
 		DUSTMERINGUE = "Nyah, not my kinda food.",
-		DUSTMOTH = "What's the deal with this lil' guy.",
-		DUSTMOTHDEN = "Everyone has a place to call home, I guess.",
+		DUSTMOTH = "Do we need this guy. Can I kill it.",
+		DUSTMOTHDEN = "Everyone needs a place to call home, I guess.",
 		EARMUFFSHAT = "Sacrifices for comfort aren't exactly uncommon.",
 		EEL = "I could gobble it whole.",
 		EEL_COOKED = "I'm watering at my meowth.",
 		EGGPLANT = "An overgrown egg, or something.",
-		EGGPLANT_COOKED = "Wait what, it's not an egg, lies!",
+		EGGPLANT_COOKED = "Wait what, it's not an egg, such lies.",
 		EGGPLANT_OVERSIZED = "No such thing as too big.",
 		EGGPLANT_SEEDS = "It's for planting eggs.",
 		ENDTABLE =
@@ -1723,7 +1723,7 @@ return{
 		FIG_COOKED = "If this tastes anya better, I give up.",
 		FIGATONI = "More weird looking food.",
 		FIGKABAB = "It tastes sweet, I hate it, have it taste horrible. Make meow feel miserable.",
-		FIREBALLSTAFF = "A staff after my own heart!",
+		FIREBALLSTAFF = "A staff after my own heart.",
 		FIRECRACKERS = "The cracks begin to show here.",
 		FIREFLIES =
 		{
@@ -1752,7 +1752,7 @@ return{
 		FISH = "Finally some good nyacking food.",
 		FISH_BOX = "Prison for my fyesh.",
 		FISH_COOKED = "Looking at it makes meow hungry.",
-		FISHINGNET = "Not my preferred way to ensnare enemies.",
+		FISHINGNET = "For ensnyaring whatever is unfortunyate enough to be ensnyared.",
 		FISHINGROD = "I had to teach myeowself how to fyesh.",
 		FISHMEAT = "Nothing beats that.",
 		FISHMEAT_COOKED = "So good~",
@@ -1805,7 +1805,7 @@ return{
 		FRUITFLY = "Stand still, cupcake.",
 		FRUITFLYFRUIT = "Aren't fruits supposed to be like, edible.",
 		FRUITMEDLEY = "Fruits are kinda boring to meow.",
-		FURTUFT = "Hey, that's not mine!",
+		FURTUFT = "Hey, that one's not mine.",
 		FUSED_SHADELING = "Oh hey, another way to die.",
 		FUSED_SHADELING_BOMB = "I should dive onto that.",
 		GARGOYLE_HOUND = "Oh you poor thing, if only anyaone cared about you.",
@@ -1836,7 +1836,7 @@ return{
 		GINGERBREADHOUSE = "Never make your housing look tasty, that defeats the point.",
 		GINGERBREADPIG = "Is it scared of meow.",
 		GINGERBREADWARG = "It's eat or be eaten.",
-		GLASSBLOCK = "Crystal castles?",
+		GLASSBLOCK = "Crystal castles...",
 		GLASSCUTTER = "This is so not cutting edge.",
 		GLASSSPIKE = "Sharp, dangerous.",
 		GLOMMER =
@@ -1861,9 +1861,9 @@ return{
 		},
 		GNARWAIL_HORN = "Could stab my heart out with this.",
 		GOATMILK = "Mhmmmh... myalk.",
-		GOGGLESHAT = "It doesn't look half bad, i guess.",
+		GOGGLESHAT = "It doesn't look half bad, I guess.",
 		GOLDEN_FARM_HOE = "Never waste gold on a hoe.",
-		GOLDENAXE = "These kinds of tools are a waste in myeow hands.",
+		GOLDENAXE = "These kinds of tools are a waste in my hands.",
 		GOLDENPICKAXE = "Do I really deserve such luxury.",
 		GOLDENPITCHFORK = "We will revolt, in style.",
 		GOLDENSHOVEL = "This better be worth the gold put into it.",
@@ -1994,7 +1994,7 @@ return{
 		HOUNDSTOOTH = "Ew, dogs.",
 		HOUNDSTOOTH_BLOWPIPE = "Those jackasses have at least one use in their life huh.",
 		HOUNDWHISTLE = "I'm not looking to befriend anya of those ugly dogs anya time soon.",
-		HUTCH = "Bet he'd taste good.",
+		HUTCH = "Bet you taste good.",
 		HUTCH_FISHBOWL =
 		{
 			GENERIC = "Don't worry little guy, you're safe with meow.",
@@ -2158,7 +2158,7 @@ return{
 			CHARGED = "It's super powerful nyow, or something.",
 			GENERIC = "Those are some big horns.",
 		},
-		LIGHTNINGGOATHORN = "Need to figure out where i can shove this.",
+		LIGHTNINGGOATHORN = "Need to figure out where I can shove this.",
 		LITTLE_WALRUS = "Shouldn't you pick on someone your size, cupcake.",
 		LIVINGLOG = "It's sad because there's nyothing to be happy about.",
 		LIVINGTREE = "I'd give you a reason to smile, but there isn't one.",
@@ -2264,8 +2264,8 @@ return{
 			BURNT = "Well it won't do jack now.",
 			DONE = "Time did its thing.",
 			DONE_NOTMEAT = "Time did its thing.",
-			DRYING = "Still kinda wet.",
-			DRYING_NOTMEAT = "Still kinda wet.",
+			DRYING = "Drying.... sounds a lot like dying... Hmm...",
+			DRYING_NOTMEAT = "Drying.... sounds a lot like dying... Hmm...",
 			DRYINGINRAIN = "No way it's drying with this rain.",
 			DRYINGINRAIN_NOTMEAT = "No way it's drying with this rain.",
 			GENERIC = "Should I...? No... or maybe...?",
@@ -2323,7 +2323,7 @@ return{
 			GENERIC = "Mhrmmmh.... toned men....",
 		},
 		MILKYWHITES = "Nyuck, gross.",
-		MINERHAT = "I feel so dirty, using fireflies like this.",
+		MINERHAT = "I'm a meownster, using fireflies like this.",
 		MINIBOATLANTERN = "It's oddly beautiful.",
 		MINIFAN = "Is this meant to be \"fun\".",
 		MINIFLARE = "The last thing I'd want is for everyone to know where I am.",
@@ -2333,14 +2333,14 @@ return{
 			UNDRAWN = "It's empty, like meow.",
 		},
 		MINISIGN_ITEM = "A sign is usually meownt to represent something.",
-		MINOTAUR = "It must have a story to tell, too bad i don't care.",
+		MINOTAUR = "It must have a story to tell, too bad I don't care.",
 		MINOTAURCHEST = "Is this what that monster was guarding?",
 		MINOTAURHORN = "That's one less beast in this meowserable world.",
 		MOLE =
 		{
 			ABOVEGROUND = "Bold of you to come out while I'm around.",
-			HELD = "It's over for you, rodent.",
-			UNDERGROUND = "That dig is notorious.",
+			HELD = "Looks so edible.",
+			UNDERGROUND = "Notorious dig.",
 		},
 		MOLEBAT = "Life had plans for you other than beauty, huh, cupcake.",
 		MOLEBATHILL = "I kinda love rummaging through trash.",
@@ -2374,7 +2374,7 @@ return{
 		MOON_ALTAR_CROWN = "I'm not worthy of this kind of power.",
 		MOON_ALTAR_GLASS = "I think it's trying to sell meow something.",
 		MOON_ALTAR_ICON = "Where's this one supposed to be even.",
-		MOON_ALTAR_IDOL = "Fancy-looking thing.",
+		MOON_ALTAR_IDOL = "Fancy-looking whatever.",
 		MOON_ALTAR_LINK = "I take it there's no turning back.",
 		MOON_ALTAR_ROCK_GLASS = "Whatever is in there wants to not be in there.",
 		MOON_ALTAR_ROCK_IDOL = "Whatever is in there wants to not be in there.",
@@ -2386,7 +2386,7 @@ return{
 		MOON_DEVICE =
 		{
 			CONSTRUCTION1 = "Ughh, I don't understand anya of this.",
-			CONSTRUCTION2 = "And things beyond my understanding piss meow off.",
+			CONSTRUCTION2 = "And things beyond my understanding are nyone of my concern.",
 			GENERIC = "Does gramps know what he's doing here.",
 		},
 		MOON_FISSURE =
@@ -3350,7 +3350,7 @@ return{
 			SLEEPING = "It will have to return to it's horrible existence some day.",
 		},
 		SPIDER_REPELLENT = "Do they hate the noise or what.",
-		SPIDER_SPITTER = "Don't spit at meow!",
+		SPIDER_SPITTER = "Don't spit at meow, freak.",
 		SPIDER_WARRIOR =
 		{
 			DEAD = "Hah, die.",
@@ -3535,7 +3535,7 @@ return{
 		THURIBLE = "Why does it smell like catnip.",
 		TICOON =
 		{
-			ABANDONED = "You go nyuck yourself too!.",
+			ABANDONED = "You go nyuck yourself too.",
 			GENERIC = "Thinks he's a bigshot.",
 			LOST_TRACK = "Hey hurry up, will ya.",
 			NEARBY = "I smell one of the kits.",
@@ -3577,7 +3577,7 @@ return{
 			GENERIC = "Great, more balls.",
 		},
 		TRAILMIX = "Some trash in a bag.",
-		TRAILS = "What a brute!",
+		TRAILS = "What a brute.",
 		TRANSISTOR = "Some kind of thingy that does... things, or something.",
 		TRAP = "That's a dumb trap but like, I won't judge.",
 		TRAP_BRAMBLE = "Those look like they hurt.",
@@ -3819,9 +3819,9 @@ return{
 		WARG = "Always outnumbered, never outgunned.",
 		WARGCORPSE =
 		{
-			BURNING = "It's already dead so like, who cares.",
-			GENERIC = "Invaders must die.",
-			REVIVING = "Something has taken hold of it!",
+			BURNING = "Burn, mutt.",
+			GENERIC = "It's already dead so like, who cares.",
+			REVIVING = "Oh for the love of-",
 		},
 		WARGLET = "Let meow put you out of your horrible existence.",
 		WARGSHRINE =
@@ -4088,7 +4088,7 @@ return{
 			ATTACKER = "%s why are you acting so strange.",
 			BEAVER = "Nya-hah, how'd he turn into... that.",
 			BEAVERGHOST = "Does this count as roadkill?",
-			FIRESTARTER = "You shouldn't be throwing a torch around like that!",
+			FIRESTARTER = "You shouldn't be throwing a torch around like that.",
 			GENERIC = "What's up, hair-ball %s.",
 			GHOST = "I'll have to find you a heart.",
 			GOOSE = "Nya-hah, how'd did he turn into... that.",

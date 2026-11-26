@@ -150,6 +150,8 @@ TUNING.WELINA_VOMIT_ITEMS =
 		["turf_beard_rug"] = legendaryChance,
 		["welina_catdye_catcoon"] = 3,
 		["welina_catdye_black"] = 3,
+		["welina_catdye_blue"] = 3,
+		["welina_catdye_shadow"] = 3,
 	-- Unsorted
 		["carrot_seeds"] = 3,
 		["corn_seeds"] = 3,
